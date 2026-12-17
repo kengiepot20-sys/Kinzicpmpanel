@@ -42,6 +42,12 @@
             "device": "1771033509",
             "sid": "CPM21"
         },
+        "KINZICHANNEL": {
+            "password": "KINZI-W5PW-H3GD-PY39",
+            "expiry": "16/01/2027",
+            "device": "",
+            "sid": "CPM2"
+        },
         "kinzicpm": {
             "password": "finral",
             "expiry": "Lifetime",
